@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
+  "template_id": "template_28eca94f4db6adec29996f95",
   "slug": "formstage-seoul",
   "name": "폼스테이지 서울",
   "version": "1.0.0",
-  "description": "2027. 05. 22 토요일　서울 성수동",
-  "category": "event",
+  "description": "프로그램과 연사, 시간표, 지난 행사 아카이브, 스폰서와 참가 신청을 갖춘 컨퍼런스·행사 홈페이지 템플릿입니다.",
+  "category": "business",
   "source_root": ".",
   "default_ref": "main",
   "manifest_path": "joripspace-template.json"

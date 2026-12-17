@@ -1,7 +1,7 @@
 export const cmsConfig = {
   id: 'formstage-seoul',
-  name: 'FORMSTAGE · JoripCMS',
-  adminTitle: 'FORMSTAGE · JoripCMS',
+  name: 'JORIP CONF · JoripCMS',
+  adminTitle: 'JORIP CONF · JoripCMS',
   adminDescription: '홈페이지 운영 및 콘텐츠 관리',
   adminBaseUrl: 'https://formstage-seoul.joripspace.run/admin',
   emailDomain: 'formstage-seoul.joripspace.run',
